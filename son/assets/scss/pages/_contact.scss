@@ -1,0 +1,138 @@
+.contact-section {
+  background: #fff;
+
+  .map-container {
+    width: 100%;
+    iframe {
+      width: 80%;
+      height: 450px;
+      border: none;
+      display: block;
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+  }
+
+  .contact-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 120px 20px;
+
+    .contact-form {
+      flex: 2;
+      .error-message {
+  color: red;   
+  font-size: 14px;
+  margin-top: 5px;
+  display: none;    
+}
+
+input.error,
+textarea.error {
+  border: 1px solid red; 
+  background-color: #fff5f5;   
+}
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        textarea {
+          width: 100%;
+          min-height: 150px;
+          padding: 15px;
+          border: 1px solid #eee;
+          resize: vertical;
+          font-family: inherit;
+        }
+
+        .input-row {
+          display: flex;
+          gap: 20px;
+
+          input {
+            flex: 1;
+            padding: 12px;
+            border: 1px solid #eee;
+          }
+        }
+
+        input[type="text"],
+        input[type="email"] {
+          padding: 12px;
+          border: 1px solid #eee;
+        }
+
+        .send-btn {
+          padding: 12px 30px;
+          background: transparent;
+          border: 1px solid #e74c3c;
+          color: #e74c3c;
+          text-transform: uppercase;
+          font-weight: 500;
+          cursor: pointer;
+          transition: 0.3s;
+
+          &:hover {
+            background: #e74c3c;
+            color: #fff;
+          }
+        }
+      }
+    }
+
+    .contact-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+
+      .info-box {
+        display: flex;
+        gap: 15px;
+        align-items: flex-start;
+
+        i {
+          font-size: 22px;
+          color: #e74c3c;
+        }
+
+        h5 {
+          font-size: 16px;
+          font-weight: 600;
+          margin-bottom: 5px;
+        }
+
+        p {
+          font-size: 14px;
+          color: #777;
+        }
+      }
+    }
+  }
+}
+.footer-social a i {
+  color: #555; 
+  transition: 0.3s;
+}
+
+.footer-social a:hover i {
+  color: #e74c3c; 
+}
+.contact-title {
+  text-align: center;
+  padding: 180px 0;
+  background-color:black;
+margin-bottom: 120px;
+
+  h1 {
+    font-size: 50px;
+    font-weight: bold;
+    font-family: "Prompt", sans-serif;
+    color: white;
+  }
+}
+

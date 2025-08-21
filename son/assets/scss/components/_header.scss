@@ -1,0 +1,112 @@
+.site-header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  padding: 30px 0;
+  transition: background 0.3s ease;
+
+  &.transparent {
+    background: transparent;
+  }
+
+  &.scrolled {
+    background: #000;
+  }
+
+  .container_header {
+    width: 90%;
+    margin: 0 auto;
+
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      .divLogo {
+        img.headerLogo {
+          max-height: 40px;
+        }
+      }
+
+      .navbar {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+
+        .nav-links {
+          display: flex;
+          gap: 30px;
+
+          li {
+            position: relative;
+
+            a {
+              color: #fff;
+              font-size: 16px;
+              font-family: "Rubik", sans-serif;
+              font-weight: 500;
+              transition: color 0.3s ease;
+
+              &:hover {
+                color: #ff5a5f;
+              }
+
+              
+            }
+
+            &.dropdown {
+              .dropdown-menu {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                min-width: 125px;
+                background: #111;
+                border-radius: 5px;
+                padding: 10px 0;
+                display: none;
+                flex-direction: column;
+                box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+                z-index: 1000;
+
+                li {
+                  a {
+                    display: block;
+                    padding: 10px 20px;
+                    color: #fff;
+                    transition: background 0.3s ease;
+
+                    &:hover {
+                      background: #222;
+                      color: #ff5a5f;
+                    }
+                  }
+                }
+              }
+
+              &:hover .dropdown-menu {
+                display: flex;
+              }
+            }
+          }
+        }
+
+        .contact-btn {
+          a {
+            background: #ff5a5f;
+            padding: 10px 25px;
+            border-radius: 30px;
+            color: #fff;
+            font-weight: 600;
+            transition: background 0.3s ease;
+
+            &:hover {
+              background: #e0484c;
+            }
+          }
+        }
+      }
+    }
+  }
+}

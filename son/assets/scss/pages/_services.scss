@@ -1,0 +1,72 @@
+.services-section {
+  padding: 150px 0 90px;
+  background: #111;
+
+  .container {
+    width: 1140px;
+    margin: 0 auto;
+.servicesTop{
+  padding-bottom: 100px;
+}
+
+    .services {
+      display: flex;
+      justify-content: space-between;
+      gap: 30px;
+
+      .service-box {
+        background: #111;
+        text-align: center;
+        cursor: pointer;
+
+        .service-img {
+          width: 100%;
+          height: 420px;
+          overflow: hidden;
+
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+          }
+        }
+
+        &:hover {
+          .service-img {
+            img {
+              transform: scale(1.1);
+            }
+          }
+        }
+
+        a {
+          color: #fff;
+          text-decoration: none;
+          display: inline-block;
+          transition: color 0.3s;
+
+          &:hover {
+            color: #bbb;
+          }
+        }
+
+        h3 {
+          font-size: 26px;
+          font-family: "Prompt", sans-serif;
+          font-weight: 600;
+          margin: 20px 0 10px;
+        }
+
+        p {
+          font-size: 16px;
+          font-family: "Prompt", sans-serif;
+          line-height: 28px;
+          color: #bbb;
+          margin: 0;
+        }
+      }
+    }
+  }
+}
